@@ -1,0 +1,39 @@
+{
+  "title": "Teman Hantu",
+  "description": "M1:E10 — Setelah mobilnya mogok, Mickey dikejar sesosok hantu mengerikan.",
+  "tags": [
+    "Musim 1",
+    "M1:E10"
+  ],
+  "sourceFile": "Teman Hantu.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 45,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M1E10:019ed185-bd80-7f72-8c54-22810eb33ef0",
+  "createdAt": "2026-01-01T11:51:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
