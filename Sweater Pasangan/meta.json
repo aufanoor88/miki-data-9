@@ -1,0 +1,39 @@
+{
+  "title": "Sweater Pasangan",
+  "description": "M3:E11 — Mickey memakai sweter yang tidak nyaman.",
+  "tags": [
+    "Musim 3",
+    "M3:E11"
+  ],
+  "sourceFile": "Sweater Pasangan.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 78,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E11:5d361775-212d-4502-92ca-494df16a847f",
+  "createdAt": "2026-01-01T11:11:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
