@@ -1,0 +1,39 @@
+{
+  "title": "Mickey Monyet",
+  "description": "M2:E10 — Monyet jahil mencuri identitas Mickey.",
+  "tags": [
+    "Musim 2",
+    "M2:E10"
+  ],
+  "sourceFile": "Mickey Monyet.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 65,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M2E10:019ed173-8b2a-7021-822f-4ffc9e222278",
+  "createdAt": "2026-01-01T11:32:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
