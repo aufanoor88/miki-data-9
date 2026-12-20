@@ -1,0 +1,39 @@
+{
+  "title": "Waktunya Film",
+  "description": "M3:E4 — Malam nonton film terganggu hujan badai dahsyat",
+  "tags": [
+    "Musim 3",
+    "M3:E4"
+  ],
+  "sourceFile": "Waktunya Film.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 69,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E4:019ed17c-110a-7b3e-8489-d92dad5b0f9e",
+  "createdAt": "2026-01-01T11:18:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
