@@ -1,0 +1,39 @@
+{
+  "title": "Nenek Goofy",
+  "description": "M2:E5 — Mickey membantu Goofy dengan mempersilakan Neneknya tinggal di rumahnya.",
+  "tags": [
+    "Musim 2",
+    "M2:E5"
+  ],
+  "sourceFile": "Nenek Goofy.mp4",
+  "segmentTime": 5,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 70,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M2E5:019ed176-6124-7d01-8e8e-995631b154bb",
+  "createdAt": "2026-01-01T11:37:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
