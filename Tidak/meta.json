@@ -1,0 +1,39 @@
+{
+  "title": "Tidak",
+  "description": "M3:E9 — Mickey meminta bantuan Donald agar bisa berkata \"tidak\".",
+  "tags": [
+    "Musim 3",
+    "M3:E9"
+  ],
+  "sourceFile": "Tidak.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 89,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E9:15b5e239-cfe9-4e1b-bd88-69631ba85877",
+  "createdAt": "2026-01-01T11:13:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
