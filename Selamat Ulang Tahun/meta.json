@@ -1,0 +1,39 @@
+{
+  "title": "Selamat Ulang Tahun",
+  "description": "M3:E6 — Pinata mengancam akan merusak pesta ulang tahun Mickey.",
+  "tags": [
+    "Musim 3",
+    "M3:E6"
+  ],
+  "sourceFile": "Selamat Ulang Tahun.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 70,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E6:0ca575b8-e370-4d14-91b3-2ea1f2de8fb8",
+  "createdAt": "2026-01-01T11:16:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
