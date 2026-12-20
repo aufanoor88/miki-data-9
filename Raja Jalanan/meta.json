@@ -1,0 +1,39 @@
+{
+  "title": "Raja Jalanan",
+  "description": "M3:E8 — Mickey mengejar geng motor yang menculik Minnie.",
+  "tags": [
+    "Musim 3",
+    "M3:E8"
+  ],
+  "sourceFile": "Raja Jalanan.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 70,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E8:ac172235-5b55-4edf-8399-dc11a295a7f2",
+  "createdAt": "2026-01-01T11:14:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
