@@ -1,0 +1,39 @@
+{
+  "title": "Negeri Kentang",
+  "description": "M1:E13 — Mickey dan Donald mencoba membangun taman hiburan dari kentang.",
+  "tags": [
+    "Musim 1",
+    "M1:E13"
+  ],
+  "sourceFile": "Negeri Kentang.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 120,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M1E13:859a8e34-e4fb-498f-928a-93c7d82d87b9",
+  "createdAt": "2026-01-01T11:48:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
