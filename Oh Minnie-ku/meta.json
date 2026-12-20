@@ -1,0 +1,39 @@
+{
+  "title": "Oh Minnie-ku",
+  "description": "M1:E12 — Mickey berusaha memikat hati Minnie di tengah hari yang sibuk di Venesia.",
+  "tags": [
+    "Musim 1",
+    "M1:E12"
+  ],
+  "sourceFile": "Oh Minnie-ku.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 43,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M1E12:019ed189-f34d-79ff-8585-58b2c37c9f3f",
+  "createdAt": "2026-01-01T11:49:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
