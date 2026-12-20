@@ -1,0 +1,39 @@
+{
+  "title": "Keajaiban Lautan Dalam",
+  "description": "M3:E7 — Profesor Von Drake meluncur dengan kapal selam",
+  "tags": [
+    "Musim 3",
+    "M3:E7"
+  ],
+  "sourceFile": "Keajaiban Lautan Dalam.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 166,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M3E7:d4b46b97-4dd6-4298-911c-0a15189a8735",
+  "createdAt": "2026-01-01T11:15:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
