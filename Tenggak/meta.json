@@ -1,0 +1,39 @@
+{
+  "title": "Tenggak",
+  "description": "M2:E4 — Mickey dan Goofy menyusut hingga berukuran mini.",
+  "tags": [
+    "Musim 2",
+    "M2:E4"
+  ],
+  "sourceFile": "Tenggak.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 64,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M2E4:019ed17b-41be-7921-9cd1-a80f538b1c0a",
+  "createdAt": "2026-01-01T11:38:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
