@@ -1,0 +1,39 @@
+{
+  "title": "Jalan Angkasa",
+  "description": "M2:E9 — Pluto mengacaukan misi luar angkasa Mickey.",
+  "tags": [
+    "Musim 2",
+    "M2:E9"
+  ],
+  "sourceFile": "Jalan Angkasa.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 73,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M2E9:019ed171-af0d-777e-a706-4c78892d6f7b",
+  "createdAt": "2026-01-01T11:33:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
