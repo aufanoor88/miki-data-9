@@ -1,0 +1,39 @@
+{
+  "title": "Kontes Anjing",
+  "description": "M1:E11 — Karena Pluto sakit, Mickey mendaftarkan Goofy ke kontes anjing besar.",
+  "tags": [
+    "Musim 1",
+    "M1:E11"
+  ],
+  "sourceFile": "Kontes Anjing.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 62,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M1E11:019ed181-223e-7d52-9857-4502606c47cf",
+  "createdAt": "2026-01-01T11:50:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
