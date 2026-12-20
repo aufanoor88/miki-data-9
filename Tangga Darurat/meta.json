@@ -1,0 +1,39 @@
+{
+  "title": "Tangga Darurat",
+  "description": "M2:E2 — Mickey bergegas menyelamatkan Minnie saat apartemennya terbakar.",
+  "tags": [
+    "Musim 2",
+    "M2:E2"
+  ],
+  "sourceFile": "Tangga Darurat.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 77,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M2E2:019ed18f-238d-77bb-b5bb-516810b65e35",
+  "createdAt": "2026-01-01T11:40:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
