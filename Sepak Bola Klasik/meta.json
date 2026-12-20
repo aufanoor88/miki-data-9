@@ -1,0 +1,39 @@
+{
+  "title": "Sepak Bola Klasik",
+  "description": "M1:E19 — Impian Mickey untuk menonton kejuaraan sepak bola terancam.",
+  "tags": [
+    "Musim 1",
+    "M1:E19"
+  ],
+  "sourceFile": "Sepak Bola Klasik.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 54,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M1E19:019ed175-804e-77bd-b2e4-a226504aba1d",
+  "createdAt": "2026-01-01T11:42:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
