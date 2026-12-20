@@ -1,0 +1,39 @@
+{
+  "title": "Telinga Kacau",
+  "description": "M1:E9 — Mickey kehilangan telinganya dan harus mengejarnya.",
+  "tags": [
+    "Musim 1",
+    "M1:E9"
+  ],
+  "sourceFile": "Telinga Kacau.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 74,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M1E9:019ed183-9a1c-7456-95a5-157aac1233b1",
+  "createdAt": "2026-01-01T11:52:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
